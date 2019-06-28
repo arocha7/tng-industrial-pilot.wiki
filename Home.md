@@ -6,6 +6,8 @@ Welcome to the tng-industrial-pilot wiki!
 
 The goal now is to add a security barrier to NS2 in order to be able to identify an attack and protect NS2 against that threat. The original NS2 was built of MDC + EAE + CC. The extended NS2 added SELK (Suricata/Filebeat + Logstash + Elasticsearch + Kibana) as shown in the picture.
 
+![MDC w/ SELK](https://meocloud.pt/link/efce53bf-4425-4c14-bfdc-295c0ec55701/40.png/)
+
 The extended NS2 offers two deliverable:
 a) a K8s deployment directory for manual deployment to a k8s cluster
 a) a TNG package for SP onboarding and deployment
