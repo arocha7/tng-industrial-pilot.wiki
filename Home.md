@@ -1,5 +1,7 @@
 Welcome to the tng-industrial-pilot wiki!
 
+# NS2
+
 << here goes content for the original NS2 from MP and SS >>
 
 # Extended NS2
